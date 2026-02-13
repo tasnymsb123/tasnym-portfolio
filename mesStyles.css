@@ -1,0 +1,33 @@
+﻿header{
+	background-color: #11abf33f;
+}
+
+nav {
+	background-color: #d9f0f5;
+	width: 30%;
+	height: 480px;
+	float: left;
+}
+section {
+	background-color: #eafafa;
+	width: 70%;
+	height: 480px;
+	float: left;
+}
+iframe {
+	width: 99%;
+	height: 470px;
+}
+h1{
+	text-align: center;
+	color: black;
+}
+h1:hover{
+	transition-delay: 1s;
+	transition-duration: 3s;
+	transform: translate(20%);
+}
+.y{
+	width: 70px;
+	font-size: 14px;
+}

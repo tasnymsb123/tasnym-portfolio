@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="controle.js"></script>
+    <link rel="stylesheet" href="mesStyles.css">
+</head>
+<body>
+    <form action="enregistrement.php" method="POST" onsubmit="return verif()">
+        <fieldset>
+            <legend>expediteur</legend>
+            <label for="">cin</label><input type="text" name="cin" id="cin" class="y">
+        </fieldset>
+        <br>
+        <fieldset>
+            <legend>destinaire</legend>
+            <label for="">nom et prenom</label><input type="text" name="np" id="np"><br>
+            <label for="">adresse:</label><input type="text" name="adr" id="adr"><br>
+            <label for="">code postale</label><input type="text" name="cp" id="cp" class="y"><br>
+        </fieldset>
+        <br>
+        <fieldset>
+            <legend>colis</legend>
+            <label for="">fragile</label>
+            <input type="radio" name="fr" id="fr1">oui
+            <input type="radio" name="fr" id="fr2">non
+            <br>
+            <label for="">transporteur</label>
+            <select name="tr" id="tr">
+                <option value="">selectionner un transporteur</option>
+                <option value="">fastcolis</option>
+                <option value="">expressservice</option>
+                <option value="">rapideliv</option>
+            </select>
+        </fieldset>
+        <br>
+        <input type="reset" value="annuler" id="">
+        <input type="submit" value="ajouter" id="">
+
+    
+</body>
+</html>
